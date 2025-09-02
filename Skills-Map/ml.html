@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Machine Learning Roadmap</title>
+  <link rel="stylesheet" href="webdev.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Dark Mode Toggle -->
+  <div class="theme-toggle">
+    <label>
+      <input type="checkbox" id="toggle-theme" />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- Sidebar -->
+  <div class="side-nav sidebar">
+    <a href="#intro">Introduction</a>
+    <a href="#types">Types of ML</a>
+    <a href="#tools">Tools & Libraries</a>
+    <a href="#algos">Important Algorithms</a>
+    <a href="#projects">Projects</a>
+  </div>
+
+  <!-- Back Button and Heading -->
+  <header>
+    <button class="back-btn" onclick="history.back()">← Back</button>
+    <h1 class="page-heading">Machine Learning Roadmap</h1>
+  </header>
+
+  <!-- Roadmap Steps -->
+  <div class="roadmap-steps">
+    <section class="step" id="intro">
+      <h2>Introduction</h2>
+      <p>Machine Learning (ML) is a subset of AI focused on algorithms that allow computers to learn from data and improve from experience.</p>
+    </section>
+
+    <section class="step" id="types">
+      <h2>Types of Machine Learning</h2>
+      <ul>
+        <li>Supervised Learning</li>
+        <li>Unsupervised Learning</li>
+        <li>Semi-Supervised Learning</li>
+        <li>Reinforcement Learning</li>
+      </ul>
+    </section>
+
+    <section class="step" id="tools">
+      <h2>Tools & Libraries</h2>
+      <ul>
+        <li>Languages: Python, R</li>
+        <li>Libraries: Scikit-learn, TensorFlow, Keras, PyTorch</li>
+        <li>Data Processing: NumPy, Pandas, Matplotlib</li>
+      </ul>
+    </section>
+
+    <section class="step" id="algos">
+      <h2>Important Algorithms</h2>
+      <ul>
+        <li>Linear/Logistic Regression</li>
+        <li>Decision Trees, Random Forest</li>
+        <li>K-Means Clustering</li>
+        <li>Support Vector Machines</li>
+        <li>Gradient Boosting (XGBoost, LightGBM)</li>
+      </ul>
+    </section>
+
+    <section class="step" id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>Movie Recommendation System</li>
+        <li>Customer Segmentation</li>
+        <li>Stock Price Predictor</li>
+        <li>Handwritten Digit Recognition</li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- Download Button -->
+  <button class="download-btn" onclick="downloadPDF()">📄 Download PDF</button>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="webdev.js"></script>
+</body>
+</html>

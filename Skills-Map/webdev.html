@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Web Dev Roadmap</title>
+  <link rel="stylesheet" href="webdev.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+
+  <button class="back-btn" onclick="location.href='index.html'">← Back</button>
+
+  <label class="theme-toggle">
+    <input type="checkbox" id="toggle-theme" />
+    <span class="slider"></span>
+  </label>
+
+  <nav class="side-nav">
+    <a href="#frontend">FRONTEND</a>
+    <a href="#backend">BACKEND</a>
+    
+  </nav>
+
+  <header>
+    <h1 class="page-heading">Web Development Roadmap</h1>
+  </header>
+
+  <main class="roadmap-steps">
+    <h1 id="frontend">Frontend stacks</h1>
+    <div class="step" id="step1">1. Learn HTML Basics</div>
+    <div class="step" id="step2">2. Understand CSS and Responsive Designing : Flexbox & Grid</div>
+    <div class="step" id="step3">3. Master JavaScript (DOM , Events , ES6+ , API's)</div>
+    <div class="step" id="step4">4. Version Control with Git & GitHub</div>
+    <div class="step" id="step5">5. Learn a JS Framework (React/Angular)</div>
+    <div class="step" id="step6">6. Learn a CSS Framework (Tailwind-CSS / SAAS)</div>
+    <div class="step" id="step7">7. Animation Libraries (GSAP / Locomotive-scrolling/ Spline)</div>
+    <div class="step" id="step8">8. Build Projects (Portfolio, Clone Apps)</div>
+    <div class="step" id="step9">9. Deployment (Netlify, Vercel, GitHub Pages)</div>
+   <h1 id="backend">Backend stacks</h1>
+    <div class="step" id="step10">10. Explore Backend Basics (Node.js, Express)</div>
+    <div class="step" id="step11">11. Learn Database Basics (MongoDB, SQL)</div>
+    <div class="step" id="step12">12. Understand REST APIs and Fetching Data</div>
+    <div class="step" id="step13">13. Explore Full-Stack Development (MERN Stack)</div>
+    <div class="step" id="step14">14. Learn Testing Basics (Jest, Cypress)</div>
+    <div class="step" id="step15">15. Explore Deployment (Heroku, AWS)</div>
+    <div class="step" id="step16">16. Stay Updated with Latest Trends (WebAssembly, JAMstack)</div>
+    <div class="step" id="step17">17. Contribute to Open Source Projects</div>
+    <div class="step" id="step18">18. Build a Strong Portfolio</div>
+    <div class="step" id="step19">19. Prepare for Interviews (Coding Challenges, System Design)</div>
+    <div class="step" id="step20">20. Keep Learning and Building</div>
+
+     <!-- icons preview on hover -->
+    <div class="icon-preview" id="iconPreview"></div>
+
+  </main>
+
+  <button class="download-btn" onclick="downloadPDF()">📄 Download as PDF</button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="webdev.js"></script>
+
+</body>
+</html>

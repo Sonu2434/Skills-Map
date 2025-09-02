@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Android Development Roadmap</title>
+ <link rel="stylesheet" href="webdev.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <button class="back-btn" onclick="location.href='index.html'">← Back</button>
+
+  <!-- Theme Toggle -->
+  <label class="theme-toggle">
+    <input type="checkbox" id="toggle-theme" />
+    <span class="slider"></span>
+  </label>
+
+  <!-- Sidebar Navigation -->
+  <nav class="side-nav">
+    <a href="#step1">Basics</a>
+    <a href="#step2">Android Studio</a>
+    <a href="#step3">Kotlin/Java</a>
+    <a href="#step4">UI Design</a>
+    <a href="#step5">Data Storage</a>
+    <a href="#step6">Networking</a>
+    <a href="#step7">Firebase</a>
+    <a href="#step8">Publishing</a>
+    <a href="#step9">Practice</a>
+  </nav>
+
+  <header>
+    <h1 class="page-heading">Android Development Roadmap</h1>
+  </header>
+
+  <main class="roadmap-steps">
+    <div class="step" id="step1">1. Learn Programming Basics (Java/Kotlin)</div>
+    <div class="step" id="step2">2. Install and Set up Android Studio</div>
+    <div class="step" id="step3">3. Learn Kotlin or Java for Android</div>
+    <div class="step" id="step4">4. Understand XML for UI Design (Layouts, Views)</div>
+    <div class="step" id="step5">5. Learn about Local Storage (Room, SharedPreferences)</div>
+    <div class="step" id="step6">6. Implement Networking (Retrofit, Volley, APIs)</div>
+    <div class="step" id="step7">7. Use Firebase (Auth, Realtime DB, Firestore)</div>
+    <div class="step" id="step8">8. Learn to Publish App on Play Store</div>
+    <div class="step" id="step9">9. Build Projects & Practice on <a href="https://www.geeksforgeeks.org/java/java/">Geeks for Geeks</a> or  <a href="https://www.hackerrank.com/domains/java">HackerRank</a></div>
+  </main>
+  <div class="app-icon-preview" id="app-icons"></div>
+
+  <button class="download-btn" onclick="downloadPDF()">📱 Download as PDF</button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="webdev.js"></script>
+</body>
+</html>

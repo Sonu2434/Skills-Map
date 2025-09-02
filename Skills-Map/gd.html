@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graphic Design Roadmap</title>
+  <link rel="stylesheet" href="webdev.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Theme Toggle -->
+  <div class="theme-toggle">
+    <label for="toggle-theme" class="slider"></label>
+    <input type="checkbox" id="toggle-theme" />
+  </div>
+
+  <!-- Back Button -->
+  <div class="nav-bar" style="display: flex; justify-content: space-between; align-items: center; padding: 10px 20px;">
+    <a href="index.html" class="btn back-btn">← Back to Home</a>
+  </div>
+
+  <!-- Sidebar Navigation -->
+  <div class="sidebar">
+    <ul class="side-nav">
+      <li><a href="#intro">Introduction</a></li>
+      <li><a href="#tools">Design Tools</a></li>
+      <li><a href="#principles">Design Principles</a></li>
+      <li><a href="#career">Career Paths</a></li>
+      <li><a href="#projects">Projects</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="content roadmap-steps" id="roadmap-content">
+    <h1 class="page-heading" id="intro">Graphic Design Roadmap</h1>
+    <p class="step">Graphic Design involves visual communication using typography, imagery, and layout techniques.</p>
+
+    <h2 class="step" id="tools">1. Design Tools to Learn</h2>
+    <ul class="step">
+      <li>Adobe Photoshop</li>
+      <li>Adobe Illustrator</li>
+      <li>Figma</li>
+      <li>Canva</li>
+    </ul>
+
+    <h2 class="step" id="principles">2. Design Principles</h2>
+    <ul class="step">
+      <li>Color Theory</li>
+      <li>Typography</li>
+      <li>Hierarchy & Contrast</li>
+      <li>White Space</li>
+    </ul>
+
+    <h2 class="step" id="career">3. Career Options</h2>
+    <ul class="step">
+      <li>Brand Designer</li>
+      <li>UI/UX Designer</li>
+      <li>Motion Graphics Artist</li>
+      <li>Freelance Illustrator</li>
+    </ul>
+
+    <h2 class="step" id="projects">4. Practice Projects</h2>
+    <ul class="step">
+      <li>Design social media posts</li>
+      <li>Create a brand logo</li>
+      <li>Mockup a website UI</li>
+    </ul>
+  </div>
+  <div id="design-icon-preview" class="icon-preview"></div>
+
+
+  <!-- Download Button -->
+  <div class="download-btn" onclick="downloadPDF()">
+    📄 Download PDF
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="webdev.js"></script>
+</body>
+</html>

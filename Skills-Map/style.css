@@ -1,0 +1,135 @@
+ body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff;
+      color: #000;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    .main-heading {
+      font-size: 3.5rem;
+      font-family:fantasy;
+      margin: 0;
+      font-weight: 300;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .flip-card {
+      background-color: transparent;
+      width: 100%;
+      height: 180px;
+      perspective: 1000px;
+      cursor: pointer;
+    }
+
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+      border-radius: 16px;
+    }
+
+    .flip-card:hover .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-card-front, .flip-card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 16px;
+      backface-visibility: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.8rem;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .flip-card-front {
+      background: rgba(255, 255, 255, 0.1);
+      color: #000;
+      transition: transform 0.3s;
+    }
+
+    .flip-card-back {
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      transform: rotateY(180deg);
+    }
+
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgb(0, 0, 0);
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    .sticky-nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      color: #fff;
+    }
+
+    .sticky-nav a {
+      text-decoration: none;
+      font-weight: 100;
+      font-size: .8rem;
+      color: #fffafa;
+      transition: color 0.3s;
+    }
+
+    .sticky-nav a:hover {
+      color: #00cba9;
+    }
+
+    .bg-animation {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: -1;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (max-width: 600px) {
+      .main-heading {
+        font-size: 1.8rem;
+      }
+
+      .flip-card-front, .flip-card-back {
+        font-size: 1rem;
+        padding: 0.8rem;
+      }
+    }
+
+
+   

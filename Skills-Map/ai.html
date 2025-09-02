@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Roadmap</title>
+  <link rel="stylesheet" href="webdev.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="theme-toggle">
+    <label>
+      <input type="checkbox" id="toggle-theme" />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <button class="back-btn" onclick="window.history.back()">← Back</button>
+
+  <div class="side-nav">
+    <a href="#basics">Basics</a>
+    <a href="#data">Understand Data</a>
+    <a href="#ml">Machine Learning</a>
+    <a href="#dl">Deep Learning</a>
+    <a href="#nlp">NLP</a>
+    <a href="#deploy">Project Deployment</a>
+  </div>
+
+  <header>
+    <h1 class="page-heading">Artificial Intelligence Roadmap</h1>
+  </header>
+
+  <div class="roadmap-steps">
+    <div class="step" id="basics">1. Learn Python(Numpy, Pandas,Matplotlib, Scikit-learn), OOP Math (Linear Algebra, Probability)</div>
+    <div class="step" id="data">2. Master Data Handling & Visualization</div>
+    <div class="step" id="ml">3. Machine Learning: Supervised , Unsupervised , PCA , etc.</div>
+    <div class="step" id="dl">4. Deep Learning: Learn Basics of Neural Network , CNN , RNN , LSTM , etc</div>
+     <div class="step" id="nlp">5. NLP: Natural Language Processing.</div>
+      <div class="step" id="deploy">6. Model Deployment using tools like Flask, Heroku , AWS</div>
+  </div>
+  <div id="ai-icon-preview" class="icon-preview"></div>
+
+
+  <button class="download-btn" onclick="downloadPDF()">📄 Download as PDF</button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="webdev.js"></script>
+</body>
+</html>

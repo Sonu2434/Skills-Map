@@ -1,0 +1,234 @@
+:root {
+  --bg-color: #020024;
+  --text-color: white;
+  --card-color: rgba(255, 255, 255, 0.1);
+  --highlight: #00f7ff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  padding: 20px;
+  overflow-x: hidden;
+  transition: background 0.5s, color 0.5s;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.page-heading {
+  font-size: 2.2rem;
+  font-weight: 600;
+}
+
+.back-btn {
+  background: var(--card-color);
+  border: none;
+  padding: 10px 20px;
+  color: var(--text-color);
+  border-radius: 12px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: rgba(7, 218, 242, 0.793);
+}
+
+.roadmap-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 800px;
+  margin: auto;
+  padding-bottom: 200px;
+}
+
+.step {
+  background: var(--card-color);
+  padding: 20px;
+  border-left: 6px solid var(--highlight);
+  border-radius: 10px;
+  font-size: 1.1rem;
+  transform: translateY(50px);
+  opacity: 0;
+}
+
+.side-nav {
+  position: fixed;
+  top: 80px;
+  left: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 10;
+}
+
+.side-nav a {
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 6px 10px;
+  border-left: 3px solid transparent;
+  transition: all 0.3s;
+}
+
+.side-nav a.active {
+  font-weight: bold;
+  border-left: 3px solid var(--highlight);
+  background: var(--card-color);
+  border-radius: 6px;
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+}
+
+.theme-toggle input {
+  display: none;
+}
+
+.theme-toggle .slider {
+  width: 50px;
+  height: 25px;
+  background: #ccc;
+  display: block;
+  border-radius: 25px;
+  position: relative;
+  cursor: pointer;
+}
+
+.theme-toggle .slider::before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2.5px;
+  left: 3px;
+  transition: 0.3s;
+}
+
+.theme-toggle input:checked + .slider {
+  background: #333;
+}
+
+.theme-toggle input:checked + .slider::before {
+  transform: translateX(25px);
+}
+
+.download-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #00f7ff;
+  border: none;
+  color: #000;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background: #000000;
+  color: azure;
+}
+
+@media (max-width: 600px) {
+  .page-heading {
+    font-size: 1.5rem;
+  }
+
+  .step {
+    font-size: 1rem;
+  }
+
+  .side-nav {
+    display: none;
+  }
+}
+
+/* Icons preview----------------- */
+.icon-preview {
+  position: fixed;
+  pointer-events: none;
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  opacity: 0;
+  z-index: 1000;
+}
+
+.icon-preview img {
+  width: 60px;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0, 247, 255, 0.4);
+}
+
+.page-heading {
+  transition: transform 0.6s ease, color 0.6s ease;
+}
+
+.page-heading:hover {
+  transform: scale(1.05);
+  color: var(--highlight);
+}
+
+/* android-dev------- */
+#step9 a{
+color: yellow;
+}
+#step9 a:hover{
+  color: #00f7ff;
+}
+
+/* Icon preview styling */
+.app-icon-preview {
+  position: fixed;
+  pointer-events: none;
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  opacity: 0;
+  z-index: 1000;
+}
+
+.app-icon-preview img {
+  width: 60px;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0, 247, 255, 0.4);
+}
+
+/* deveops------- */
+  strong{
+    color: crimson;
+  }
+
+  /* graphics design icon-previw----- */
+  .icon-preview img {
+  width: 90px;              /* Increased size */
+  height: auto;
+  transition: transform 0.3s ease;
+  transform: scale(1);
+}
+
+.icon-preview.show img {
+  transform: scale(1.2);    /* Optional scaling effect */
+}
+

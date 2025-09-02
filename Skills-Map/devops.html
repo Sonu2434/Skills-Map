@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DevOps Roadmap</title>
+  <link rel="stylesheet" href="webdev.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Dark Mode Toggle -->
+  <div class="theme-toggle">
+    <label>
+      <input type="checkbox" id="toggle-theme" />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- Back Button -->
+  <button class="back-btn" onclick="window.history.back()">← Back</button>
+
+  <!-- Side Navigation -->
+  <div class="side-nav">
+    <a href="#intro">Introduction</a>
+     <a href="#lang">Programming Basics</a>
+    <a href="#tools">Tools</a>
+    <a href="#ci-cd">CI/CD</a>
+    <a href="#Containers">Containers</a>
+    <a href="#IAC">IAC</a>
+    <a href="#Clouds">Clouds</a>
+    <a href="#Projects">Projects</a>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <h1 class="page-heading">DevOps Roadmap</h1>
+  </header>
+
+  <!-- Roadmap Steps -->
+  <div class="roadmap-steps">
+    <div class="step" id="intro">
+      <strong>1. Introduction:</strong>Learn LINUX fundamentals and Networking Concepts(HTTP/HTTPS, DNS , IP , Port)
+    </div>
+    <div class="step" id="lang">
+      <strong>2. Languages:</strong> Basics Programming (Python , Shell scripting).
+    </div>
+    <div class="step" id="tools">
+      <strong>3. Essential Tools :</strong>Versions Control with Git and Github. 
+    </div>
+    <div class="step" id="ci-cd">
+      <strong>4. CI/CD:</strong> Learn Jenkins, GitHub Actions, GitLab CI for automation. Understand deployment strategies and testing pipelines.
+    </div>
+    <div class="step" id="Containers">
+      <strong>5. Containers & Dockers:</strong> Understand containerization with Docker and Kubernetes. Learn to create, manage, and deploy containers.
+    </div>
+    <div class="step" id="IAC">
+      <strong>6. Infrastructure as Code (IAC):</strong> Learn tools like Terraform or Ansible for automating infrastructure deployment and management.
+    </div>
+    <div class="step" id="Clouds">
+      <strong>7. Cloud Provider:</strong> Learn any One Cloud Provider (AWS, Azure, GCP). Understand services like EC2, S3, Lambda, etc.
+    </div>
+    <div class="step" id="Projects">
+      <strong>8. Real-World Projects:</strong> Build and deploy real-world applications. Implement CI/CD pipelines, containerization, and cloud deployment.
+    </div>
+  </div>
+  <div id="devops-icon-preview" class="icon-preview"></div>
+
+  <!-- Download PDF Button -->
+  <button class="download-btn" onclick="downloadPDF()">📄 Download as PDF</button>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="webdev.js"></script>
+</body>
+</html>
